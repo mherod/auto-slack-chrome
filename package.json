@@ -70,7 +70,7 @@
   "dependencies": {
     "axios": "1.7.9",
     "date-fns": "^4.1.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "zod": "3.23.8"
   }
 }
